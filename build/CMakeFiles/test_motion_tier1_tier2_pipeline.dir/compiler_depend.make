@@ -367,8 +367,8 @@ CMakeFiles/test_motion_tier1_tier2_pipeline.dir/tests/test_motion_tier1_tier2_pi
   /usr/local/include/xinfer/tensor.hpp \
   /usr/local/include/xinfer/xinfer.hpp
 
-test_motion_tier1_tier2_pipeline: /lib/libopenvino.so.2400 \
-  /lib64/ld-linux-x86-64.so.2 \
+test_motion_tier1_tier2_pipeline: /lib64/ld-linux-x86-64.so.2 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
   /usr/lib/x86_64-linux-gnu/crtn.o \
@@ -500,6 +500,8 @@ CMakeFiles/test_motion_tier1_tier2_pipeline.dir/tests/test_motion_tier1_tier2_pi
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
+
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
@@ -858,8 +860,6 @@ CMakeFiles/test_motion_tier1_tier2_pipeline.dir/tests/test_motion_tier1_tier2_pi
 /usr/include/c++/15/bits/nested_exception.h:
 
 /usr/include/linux/sched/types.h:
-
-/lib/libopenvino.so.2400:
 
 /usr/include/c++/15/bits/basic_ios.tcc:
 

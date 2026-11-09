@@ -340,6 +340,19 @@ test_motion_tier1_tier2_pipeline/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build.make CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build
 .PHONY : test_motion_tier1_tier2_pipeline/fast
 
+#=============================================================================
+# Target rules for targets named test_century_dispatch
+
+# Build rule for target.
+test_century_dispatch: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_century_dispatch
+.PHONY : test_century_dispatch
+
+# fast build rule for target.
+test_century_dispatch/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/build
+.PHONY : test_century_dispatch/fast
+
 benchmarks/bench_latency.o: benchmarks/bench_latency.cpp.o
 .PHONY : benchmarks/bench_latency.o
 
@@ -604,6 +617,30 @@ tests/test_canfd_bus.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_canfd_bus.dir/build.make CMakeFiles/test_canfd_bus.dir/tests/test_canfd_bus.cpp.s
 .PHONY : tests/test_canfd_bus.cpp.s
 
+tests/test_century_dispatch.o: tests/test_century_dispatch.cpp.o
+.PHONY : tests/test_century_dispatch.o
+
+# target to build an object file
+tests/test_century_dispatch.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.o
+.PHONY : tests/test_century_dispatch.cpp.o
+
+tests/test_century_dispatch.i: tests/test_century_dispatch.cpp.i
+.PHONY : tests/test_century_dispatch.i
+
+# target to preprocess a source file
+tests/test_century_dispatch.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.i
+.PHONY : tests/test_century_dispatch.cpp.i
+
+tests/test_century_dispatch.s: tests/test_century_dispatch.cpp.s
+.PHONY : tests/test_century_dispatch.s
+
+# target to generate assembly for a file
+tests/test_century_dispatch.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.s
+.PHONY : tests/test_century_dispatch.cpp.s
+
 tests/test_ethercat_l2.o: tests/test_ethercat_l2.cpp.o
 .PHONY : tests/test_ethercat_l2.o
 
@@ -840,6 +877,7 @@ help:
 	@echo "... motion_guard_dissector_plugin"
 	@echo "... motion_guard_static"
 	@echo "... test_canfd_bus"
+	@echo "... test_century_dispatch"
 	@echo "... test_ethercat_l2"
 	@echo "... test_iso15066_ssm_a3"
 	@echo "... test_motion_cbf"
@@ -876,6 +914,9 @@ help:
 	@echo "... tests/test_canfd_bus.o"
 	@echo "... tests/test_canfd_bus.i"
 	@echo "... tests/test_canfd_bus.s"
+	@echo "... tests/test_century_dispatch.o"
+	@echo "... tests/test_century_dispatch.i"
+	@echo "... tests/test_century_dispatch.s"
 	@echo "... tests/test_ethercat_l2.o"
 	@echo "... tests/test_ethercat_l2.i"
 	@echo "... tests/test_ethercat_l2.s"

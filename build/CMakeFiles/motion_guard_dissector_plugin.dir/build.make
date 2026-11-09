@@ -99,6 +99,7 @@ motion_guard_dissector_plugin.so: CMakeFiles/motion_guard_dissector_plugin.dir/c
 motion_guard_dissector_plugin.so: libmotion_guard.so
 motion_guard_dissector_plugin.so: /usr/local/lib/libblackbox.so
 motion_guard_dissector_plugin.so: /usr/local/lib/libxinfer.so
+motion_guard_dissector_plugin.so: /usr/lib/x86_64-linux-gnu/libcrypto.so
 motion_guard_dissector_plugin.so: CMakeFiles/motion_guard_dissector_plugin.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library motion_guard_dissector_plugin.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/motion_guard_dissector_plugin.dir/link.txt --verbose=$(VERBOSE)

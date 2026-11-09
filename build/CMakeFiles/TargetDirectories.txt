@@ -11,6 +11,7 @@
 /home/kami/motion-guard/build/CMakeFiles/test_surgical_tsn.dir
 /home/kami/motion-guard/build/CMakeFiles/test_plugin.dir
 /home/kami/motion-guard/build/CMakeFiles/test_motion_tier1_tier2_pipeline.dir
+/home/kami/motion-guard/build/CMakeFiles/test_century_dispatch.dir
 /home/kami/motion-guard/build/CMakeFiles/test.dir
 /home/kami/motion-guard/build/CMakeFiles/edit_cache.dir
 /home/kami/motion-guard/build/CMakeFiles/rebuild_cache.dir

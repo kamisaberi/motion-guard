@@ -276,8 +276,8 @@ CMakeFiles/test_ethercat_l2.dir/tests/test_ethercat_l2.cpp.o: /home/kami/motion-
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h
 
-test_ethercat_l2: /lib/libopenvino.so.2400 \
-  /lib64/ld-linux-x86-64.so.2 \
+test_ethercat_l2: /lib64/ld-linux-x86-64.so.2 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
   /usr/lib/x86_64-linux-gnu/crtn.o \
@@ -512,8 +512,6 @@ CMakeFiles/test_ethercat_l2.dir/tests/test_ethercat_l2.cpp.o:
 /home/kami/motion-guard/include/motion_guard/protocols/shm_motion.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
-
-/lib/libopenvino.so.2400:
 
 /usr/include/c++/15/bits/basic_ios.tcc:
 
@@ -866,6 +864,8 @@ CMakeFiles/test_ethercat_l2.dir/tests/test_ethercat_l2.cpp.o:
 /usr/include/c++/15/bits/functexcept.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
+
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
