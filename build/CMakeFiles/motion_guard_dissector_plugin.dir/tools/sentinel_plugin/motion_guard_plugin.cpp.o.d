@@ -1,7 +1,7 @@
 CMakeFiles/motion_guard_dissector_plugin.dir/tools/sentinel_plugin/motion_guard_plugin.cpp.o: \
  /home/kami/motion-guard/tools/sentinel_plugin/motion_guard_plugin.cpp \
  /usr/include/stdc-predef.h \
- /home/kami/blackbox-sentinel/include/sentinel/sdk/abi.hpp \
+ /home/kami/motion-guard/../blackbox-sentinel/include/sentinel/sdk/abi.hpp \
  /usr/include/c++/15/cstddef \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \

@@ -72,6 +72,7 @@ all: CMakeFiles/bench_latency.dir/all
 all: CMakeFiles/test_ethercat_l2.dir/all
 all: CMakeFiles/test_canfd_bus.dir/all
 all: CMakeFiles/test_motion_cbf.dir/all
+all: CMakeFiles/test_iso15066_ssm_a3.dir/all
 all: CMakeFiles/test_surgical_tsn.dir/all
 all: CMakeFiles/test_plugin.dir/all
 all: CMakeFiles/test_motion_tier1_tier2_pipeline.dir/all
@@ -87,6 +88,7 @@ codegen: CMakeFiles/bench_latency.dir/codegen
 codegen: CMakeFiles/test_ethercat_l2.dir/codegen
 codegen: CMakeFiles/test_canfd_bus.dir/codegen
 codegen: CMakeFiles/test_motion_cbf.dir/codegen
+codegen: CMakeFiles/test_iso15066_ssm_a3.dir/codegen
 codegen: CMakeFiles/test_surgical_tsn.dir/codegen
 codegen: CMakeFiles/test_plugin.dir/codegen
 codegen: CMakeFiles/test_motion_tier1_tier2_pipeline.dir/codegen
@@ -106,6 +108,7 @@ clean: CMakeFiles/bench_latency.dir/clean
 clean: CMakeFiles/test_ethercat_l2.dir/clean
 clean: CMakeFiles/test_canfd_bus.dir/clean
 clean: CMakeFiles/test_motion_cbf.dir/clean
+clean: CMakeFiles/test_iso15066_ssm_a3.dir/clean
 clean: CMakeFiles/test_surgical_tsn.dir/clean
 clean: CMakeFiles/test_plugin.dir/clean
 clean: CMakeFiles/test_motion_tier1_tier2_pipeline.dir/clean
@@ -374,7 +377,7 @@ CMakeFiles/test_canfd_bus.dir/clean:
 CMakeFiles/test_motion_cbf.dir/all: CMakeFiles/motion_guard.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_cbf.dir/build.make CMakeFiles/test_motion_cbf.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_cbf.dir/build.make CMakeFiles/test_motion_cbf.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=31,32 "Built target test_motion_cbf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=33,34 "Built target test_motion_cbf"
 .PHONY : CMakeFiles/test_motion_cbf.dir/all
 
 # Build rule for subdir invocation for target.
@@ -391,7 +394,7 @@ test_motion_cbf: CMakeFiles/test_motion_cbf.dir/rule
 # codegen rule for target.
 CMakeFiles/test_motion_cbf.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_cbf.dir/build.make CMakeFiles/test_motion_cbf.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=31,32 "Finished codegen for target test_motion_cbf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=33,34 "Finished codegen for target test_motion_cbf"
 .PHONY : CMakeFiles/test_motion_cbf.dir/codegen
 
 # clean rule for target.
@@ -400,13 +403,45 @@ CMakeFiles/test_motion_cbf.dir/clean:
 .PHONY : CMakeFiles/test_motion_cbf.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/test_iso15066_ssm_a3.dir
+
+# All Build rule for target.
+CMakeFiles/test_iso15066_ssm_a3.dir/all: CMakeFiles/motion_guard.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=31,32 "Built target test_iso15066_ssm_a3"
+.PHONY : CMakeFiles/test_iso15066_ssm_a3.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_iso15066_ssm_a3.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kami/motion-guard/build/CMakeFiles 11
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_iso15066_ssm_a3.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kami/motion-guard/build/CMakeFiles 0
+.PHONY : CMakeFiles/test_iso15066_ssm_a3.dir/rule
+
+# Convenience name for target.
+test_iso15066_ssm_a3: CMakeFiles/test_iso15066_ssm_a3.dir/rule
+.PHONY : test_iso15066_ssm_a3
+
+# codegen rule for target.
+CMakeFiles/test_iso15066_ssm_a3.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=31,32 "Finished codegen for target test_iso15066_ssm_a3"
+.PHONY : CMakeFiles/test_iso15066_ssm_a3.dir/codegen
+
+# clean rule for target.
+CMakeFiles/test_iso15066_ssm_a3.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/clean
+.PHONY : CMakeFiles/test_iso15066_ssm_a3.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/test_surgical_tsn.dir
 
 # All Build rule for target.
 CMakeFiles/test_surgical_tsn.dir/all: CMakeFiles/motion_guard.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_surgical_tsn.dir/build.make CMakeFiles/test_surgical_tsn.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_surgical_tsn.dir/build.make CMakeFiles/test_surgical_tsn.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=37,38 "Built target test_surgical_tsn"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=39,40 "Built target test_surgical_tsn"
 .PHONY : CMakeFiles/test_surgical_tsn.dir/all
 
 # Build rule for subdir invocation for target.
@@ -423,7 +458,7 @@ test_surgical_tsn: CMakeFiles/test_surgical_tsn.dir/rule
 # codegen rule for target.
 CMakeFiles/test_surgical_tsn.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_surgical_tsn.dir/build.make CMakeFiles/test_surgical_tsn.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=37,38 "Finished codegen for target test_surgical_tsn"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=39,40 "Finished codegen for target test_surgical_tsn"
 .PHONY : CMakeFiles/test_surgical_tsn.dir/codegen
 
 # clean rule for target.
@@ -438,7 +473,7 @@ CMakeFiles/test_surgical_tsn.dir/clean:
 CMakeFiles/test_plugin.dir/all: CMakeFiles/motion_guard.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_plugin.dir/build.make CMakeFiles/test_plugin.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_plugin.dir/build.make CMakeFiles/test_plugin.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=35,36 "Built target test_plugin"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=37,38 "Built target test_plugin"
 .PHONY : CMakeFiles/test_plugin.dir/all
 
 # Build rule for subdir invocation for target.
@@ -455,7 +490,7 @@ test_plugin: CMakeFiles/test_plugin.dir/rule
 # codegen rule for target.
 CMakeFiles/test_plugin.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_plugin.dir/build.make CMakeFiles/test_plugin.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=35,36 "Finished codegen for target test_plugin"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=37,38 "Finished codegen for target test_plugin"
 .PHONY : CMakeFiles/test_plugin.dir/codegen
 
 # clean rule for target.
@@ -470,7 +505,7 @@ CMakeFiles/test_plugin.dir/clean:
 CMakeFiles/test_motion_tier1_tier2_pipeline.dir/all: CMakeFiles/motion_guard.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build.make CMakeFiles/test_motion_tier1_tier2_pipeline.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build.make CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=33,34 "Built target test_motion_tier1_tier2_pipeline"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=35,36 "Built target test_motion_tier1_tier2_pipeline"
 .PHONY : CMakeFiles/test_motion_tier1_tier2_pipeline.dir/all
 
 # Build rule for subdir invocation for target.
@@ -487,7 +522,7 @@ test_motion_tier1_tier2_pipeline: CMakeFiles/test_motion_tier1_tier2_pipeline.di
 # codegen rule for target.
 CMakeFiles/test_motion_tier1_tier2_pipeline.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_motion_tier1_tier2_pipeline.dir/build.make CMakeFiles/test_motion_tier1_tier2_pipeline.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=33,34 "Finished codegen for target test_motion_tier1_tier2_pipeline"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=35,36 "Finished codegen for target test_motion_tier1_tier2_pipeline"
 .PHONY : CMakeFiles/test_motion_tier1_tier2_pipeline.dir/codegen
 
 # clean rule for target.

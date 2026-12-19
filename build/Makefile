@@ -289,6 +289,19 @@ test_motion_cbf/fast:
 .PHONY : test_motion_cbf/fast
 
 #=============================================================================
+# Target rules for targets named test_iso15066_ssm_a3
+
+# Build rule for target.
+test_iso15066_ssm_a3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_iso15066_ssm_a3
+.PHONY : test_iso15066_ssm_a3
+
+# fast build rule for target.
+test_iso15066_ssm_a3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/build
+.PHONY : test_iso15066_ssm_a3/fast
+
+#=============================================================================
 # Target rules for targets named test_surgical_tsn
 
 # Build rule for target.
@@ -615,6 +628,30 @@ tests/test_ethercat_l2.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ethercat_l2.dir/build.make CMakeFiles/test_ethercat_l2.dir/tests/test_ethercat_l2.cpp.s
 .PHONY : tests/test_ethercat_l2.cpp.s
 
+tests/test_iso15066_ssm_a3.o: tests/test_iso15066_ssm_a3.cpp.o
+.PHONY : tests/test_iso15066_ssm_a3.o
+
+# target to build an object file
+tests/test_iso15066_ssm_a3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/tests/test_iso15066_ssm_a3.cpp.o
+.PHONY : tests/test_iso15066_ssm_a3.cpp.o
+
+tests/test_iso15066_ssm_a3.i: tests/test_iso15066_ssm_a3.cpp.i
+.PHONY : tests/test_iso15066_ssm_a3.i
+
+# target to preprocess a source file
+tests/test_iso15066_ssm_a3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/tests/test_iso15066_ssm_a3.cpp.i
+.PHONY : tests/test_iso15066_ssm_a3.cpp.i
+
+tests/test_iso15066_ssm_a3.s: tests/test_iso15066_ssm_a3.cpp.s
+.PHONY : tests/test_iso15066_ssm_a3.s
+
+# target to generate assembly for a file
+tests/test_iso15066_ssm_a3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_iso15066_ssm_a3.dir/build.make CMakeFiles/test_iso15066_ssm_a3.dir/tests/test_iso15066_ssm_a3.cpp.s
+.PHONY : tests/test_iso15066_ssm_a3.cpp.s
+
 tests/test_motion_cbf.o: tests/test_motion_cbf.cpp.o
 .PHONY : tests/test_motion_cbf.o
 
@@ -804,6 +841,7 @@ help:
 	@echo "... motion_guard_static"
 	@echo "... test_canfd_bus"
 	@echo "... test_ethercat_l2"
+	@echo "... test_iso15066_ssm_a3"
 	@echo "... test_motion_cbf"
 	@echo "... test_motion_tier1_tier2_pipeline"
 	@echo "... test_plugin"
@@ -841,6 +879,9 @@ help:
 	@echo "... tests/test_ethercat_l2.o"
 	@echo "... tests/test_ethercat_l2.i"
 	@echo "... tests/test_ethercat_l2.s"
+	@echo "... tests/test_iso15066_ssm_a3.o"
+	@echo "... tests/test_iso15066_ssm_a3.i"
+	@echo "... tests/test_iso15066_ssm_a3.s"
 	@echo "... tests/test_motion_cbf.o"
 	@echo "... tests/test_motion_cbf.i"
 	@echo "... tests/test_motion_cbf.s"

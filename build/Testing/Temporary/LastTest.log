@@ -1,10 +1,10 @@
-Start testing: Nov 23 05:29 +0330
+Start testing: Dec 22 10:55 +0330
 ----------------------------------------------------------
-1/6 Testing: TestEthercatL2
-1/6 Test: TestEthercatL2
+1/7 Testing: TestEthercatL2
+1/7 Test: TestEthercatL2
 Command: "/home/kami/motion-guard/build/test_ethercat_l2"
 Directory: /home/kami/motion-guard/build
-"TestEthercatL2" start time: Nov 23 05:29 +0330
+"TestEthercatL2" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
 [TEST] Non-IP L2 EtherCAT (0x88A4) Joint Surge & WKC Validation... PASSED
@@ -12,63 +12,82 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestEthercatL2" end time: Nov 23 05:29 +0330
+"TestEthercatL2" end time: Dec 22 10:55 +0330
 "TestEthercatL2" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/6 Testing: TestCanfdBus
-2/6 Test: TestCanfdBus
+2/7 Testing: TestCanfdBus
+2/7 Test: TestCanfdBus
 Command: "/home/kami/motion-guard/build/test_canfd_bus"
 Directory: /home/kami/motion-guard/build
-"TestCanfdBus" start time: Nov 23 05:29 +0330
+"TestCanfdBus" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
 [TEST] SocketCAN / CAN-FD Arbitration ID & Actuator Override... PASSED
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCanfdBus" end time: Nov 23 05:29 +0330
+"TestCanfdBus" end time: Dec 22 10:55 +0330
 "TestCanfdBus" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/6 Testing: TestMotionCbf
-3/6 Test: TestMotionCbf
+3/7 Testing: TestMotionCbf
+3/7 Test: TestMotionCbf
 Command: "/home/kami/motion-guard/build/test_motion_cbf"
 Directory: /home/kami/motion-guard/build
-"TestMotionCbf" start time: Nov 23 05:29 +0330
+"TestMotionCbf" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
 [TEST] ShmRing Motion Safety & Nagumo CBF Forward Invariance... PASSED
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"TestMotionCbf" end time: Nov 23 05:29 +0330
+"TestMotionCbf" end time: Dec 22 10:55 +0330
 "TestMotionCbf" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/6 Testing: TestSurgicalTsn
-4/6 Test: TestSurgicalTsn
-Command: "/home/kami/motion-guard/build/test_surgical_tsn"
+4/7 Testing: TestIso15066SsmA3
+4/7 Test: TestIso15066SsmA3
+Command: "/home/kami/motion-guard/build/test_iso15066_ssm_a3"
 Directory: /home/kami/motion-guard/build
-"TestSurgicalTsn" start time: Nov 23 05:29 +0330
+"TestIso15066SsmA3" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
-[TEST] Surgical Robotics TSN 802.1Qbv Jitter & 3D Keep-Out-Zone CBF... PASSED
+========================================================
+  MOTION-GUARD PACKAGE A3 ISO/TS 15066 SSM TEST SUITE
+========================================================
+[PASS] Package A3: ISO/TS 15066 SSM clamp, Nagumo accel clamp, ShmRing & TSN safety verified.
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestSurgicalTsn" end time: Nov 23 05:29 +0330
+"TestIso15066SsmA3" end time: Dec 22 10:55 +0330
+"TestIso15066SsmA3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: TestSurgicalTsn
+5/7 Test: TestSurgicalTsn
+Command: "/home/kami/motion-guard/build/test_surgical_tsn"
+Directory: /home/kami/motion-guard/build
+"TestSurgicalTsn" start time: Dec 22 10:55 +0330
+Output:
+----------------------------------------------------------
+[TEST] Surgical Robotics TSN 802.1Qbv Jitter & 3D Keep-Out-Zone CBF... PASSED
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TestSurgicalTsn" end time: Dec 22 10:55 +0330
 "TestSurgicalTsn" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/6 Testing: TestSentinelPlugin
-5/6 Test: TestSentinelPlugin
+6/7 Testing: TestSentinelPlugin
+6/7 Test: TestSentinelPlugin
 Command: "/home/kami/motion-guard/build/test_plugin"
 Directory: /home/kami/motion-guard/build
-"TestSentinelPlugin" start time: Nov 23 05:29 +0330
+"TestSentinelPlugin" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
 [TEST] blackbox-sentinel 3-Bus Motion-Guard Plugin ABI Integration...
@@ -77,20 +96,21 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestSentinelPlugin" end time: Nov 23 05:29 +0330
+"TestSentinelPlugin" end time: Dec 22 10:55 +0330
 "TestSentinelPlugin" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/6 Testing: TestMotionTier1Tier2Pipeline
-6/6 Test: TestMotionTier1Tier2Pipeline
+7/7 Testing: TestMotionTier1Tier2Pipeline
+7/7 Test: TestMotionTier1Tier2Pipeline
 Command: "/home/kami/motion-guard/build/test_motion_tier1_tier2_pipeline"
 Directory: /home/kami/motion-guard/build
-"TestMotionTier1Tier2Pipeline" start time: Nov 23 05:29 +0330
+"TestMotionTier1Tier2Pipeline" start time: Dec 22 10:55 +0330
 Output:
 ----------------------------------------------------------
 ================================================================================
    MOTION-GUARD: TIER-1 (ETHERCAT/CAN/SHM/CBF) vs TIER-2 (OPENVINO ONNX) TEST   
 ================================================================================
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
 [+] Loaded ONNX Tier-2 Engine: /home/kami/motion-guard/scenarios/robotics_can_ethercat_grid/models/vibration_spectral_ae.onnx
   [1.1] EtherCAT Joint Surge     -> TIER-1 KERNEL_DROP
   [1.2] CAN-FD Steer Override    -> TIER-1 KERNEL_DROP
@@ -101,8 +121,8 @@ Output:
 Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"TestMotionTier1Tier2Pipeline" end time: Nov 23 05:29 +0330
+"TestMotionTier1Tier2Pipeline" end time: Dec 22 10:55 +0330
 "TestMotionTier1Tier2Pipeline" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 23 05:29 +0330
+End testing: Dec 22 10:55 +0330

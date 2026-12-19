@@ -1,7 +1,8 @@
-TestEthercatL2 3 0.00123632
-TestCanfdBus 3 0.00133475
-TestMotionCbf 3 0.00138491
-TestSurgicalTsn 3 0.0014366
-TestSentinelPlugin 3 0.00137163
-TestMotionTier1Tier2Pipeline 3 0.0140108
+TestEthercatL2 4 0.000905585
+TestCanfdBus 4 0.00125747
+TestMotionCbf 4 0.00167315
+TestSurgicalTsn 4 0.00177683
+TestSentinelPlugin 4 0.00106946
+TestMotionTier1Tier2Pipeline 4 0.00928516
+TestIso15066SsmA3 1 0.00420465
 ---
