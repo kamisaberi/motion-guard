@@ -5,5 +5,5 @@ TestSurgicalTsn 6 0.000612108
 TestSentinelPlugin 6 0.000600451
 TestMotionTier1Tier2Pipeline 6 0.0052734
 TestIso15066SsmA3 3 0.00125491
-TestCenturyDispatchMotion 3 0.00488827
+TestCenturyDispatchMotion 5 0.00285419
 ---
