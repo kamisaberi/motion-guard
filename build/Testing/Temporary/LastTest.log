@@ -1,19 +1,181 @@
-Start testing: Dec 25 19:54 +0330
+Start testing: Dec 26 00:27 +0330
 ----------------------------------------------------------
-8/8 Testing: TestCenturyDispatchMotion
-8/8 Test: TestCenturyDispatchMotion
-Command: "/home/kami/motion-guard/build/test_century_dispatch"
+1/10 Testing: TestEthercatL2
+1/10 Test: TestEthercatL2
+Command: "/home/kami/motion-guard/build/test_ethercat_l2"
 Directory: /home/kami/motion-guard/build
-"TestCenturyDispatchMotion" start time: Dec 25 19:54 +0330
+"TestEthercatL2" start time: Dec 26 00:27 +0330
 Output:
 ----------------------------------------------------------
-[motion-guard] Century P25 dispatch mean: 4.86402 ns/frame (sink=0)
+[TEST] Non-IP L2 EtherCAT (0x88A4) Joint Surge & WKC Validation... PASSED
 <end of output>
-Test time =   0.02 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchMotion" end time: Dec 25 19:54 +0330
+"TestEthercatL2" end time: Dec 26 00:27 +0330
+"TestEthercatL2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/10 Testing: TestCanfdBus
+2/10 Test: TestCanfdBus
+Command: "/home/kami/motion-guard/build/test_canfd_bus"
+Directory: /home/kami/motion-guard/build
+"TestCanfdBus" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] SocketCAN / CAN-FD Arbitration ID & Actuator Override... PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestCanfdBus" end time: Dec 26 00:27 +0330
+"TestCanfdBus" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/10 Testing: TestMotionCbf
+3/10 Test: TestMotionCbf
+Command: "/home/kami/motion-guard/build/test_motion_cbf"
+Directory: /home/kami/motion-guard/build
+"TestMotionCbf" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] ShmRing Motion Safety & Nagumo CBF Forward Invariance... PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestMotionCbf" end time: Dec 26 00:27 +0330
+"TestMotionCbf" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: TestIso15066SsmA3
+4/10 Test: TestIso15066SsmA3
+Command: "/home/kami/motion-guard/build/test_iso15066_ssm_a3"
+Directory: /home/kami/motion-guard/build
+"TestIso15066SsmA3" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+========================================================
+  MOTION-GUARD PACKAGE A3 ISO/TS 15066 SSM TEST SUITE
+========================================================
+[PASS] Package A3: ISO/TS 15066 SSM clamp, Nagumo accel clamp, ShmRing & TSN safety verified.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestIso15066SsmA3" end time: Dec 26 00:27 +0330
+"TestIso15066SsmA3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: TestSurgicalTsn
+5/10 Test: TestSurgicalTsn
+Command: "/home/kami/motion-guard/build/test_surgical_tsn"
+Directory: /home/kami/motion-guard/build
+"TestSurgicalTsn" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] Surgical Robotics TSN 802.1Qbv Jitter & 3D Keep-Out-Zone CBF... PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestSurgicalTsn" end time: Dec 26 00:27 +0330
+"TestSurgicalTsn" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: TestSentinelPlugin
+6/10 Test: TestSentinelPlugin
+Command: "/home/kami/motion-guard/build/test_plugin"
+Directory: /home/kami/motion-guard/build
+"TestSentinelPlugin" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] blackbox-sentinel 3-Bus Motion-Guard Plugin ABI Integration...
+>>> RESULT: SUCCESS (3-Bus Motion-Guard Plugin Verified) <<<
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestSentinelPlugin" end time: Dec 26 00:27 +0330
+"TestSentinelPlugin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: TestMotionTier1Tier2Pipeline
+7/10 Test: TestMotionTier1Tier2Pipeline
+Command: "/home/kami/motion-guard/build/test_motion_tier1_tier2_pipeline"
+Directory: /home/kami/motion-guard/build
+"TestMotionTier1Tier2Pipeline" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+================================================================================
+   MOTION-GUARD: TIER-1 (ETHERCAT/CAN/SHM/CBF) vs TIER-2 (OPENVINO ONNX) TEST   
+================================================================================
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[+] Loaded ONNX Tier-2 Engine: /home/kami/motion-guard/scenarios/robotics_can_ethercat_grid/models/vibration_spectral_ae.onnx
+  [1.1] EtherCAT Joint Surge     -> TIER-1 KERNEL_DROP
+  [1.2] CAN-FD Steer Override    -> TIER-1 KERNEL_DROP
+  [1.3] ShmRing Collision Stop   -> TIER-1 KERNEL_DROP
+  [2.1] Tier-2 Vibration AE      -> Normal: 0.133098 (PASS) | Anomaly: 0.920141 (DROP)
+>>> RESULT: SUCCESS (ALL MOTION-GUARD TIER-1 & TIER-2 INVARIANTS VERIFIED) <<<
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"TestMotionTier1Tier2Pipeline" end time: Dec 26 00:27 +0330
+"TestMotionTier1Tier2Pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/10 Testing: TestCenturyDispatchMotion
+8/10 Test: TestCenturyDispatchMotion
+Command: "/home/kami/motion-guard/build/test_century_dispatch"
+Directory: /home/kami/motion-guard/build
+"TestCenturyDispatchMotion" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[motion-guard] Century P25 dispatch mean: 4.54243 ns/frame (sink=0)
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TestCenturyDispatchMotion" end time: Dec 26 00:27 +0330
 "TestCenturyDispatchMotion" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 25 19:54 +0330
+9/10 Testing: TestAryoMotionCentury
+9/10 Test: TestAryoMotionCentury
+Command: "/home/kami/motion-guard/build/aryo-motion" "verify-century"
+Directory: /home/kami/motion-guard/build
+"TestAryoMotionCentury" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[aryo-motion] Century RK4 Twins (P25/P89): PASS
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestAryoMotionCentury" end time: Dec 26 00:27 +0330
+"TestAryoMotionCentury" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/10 Testing: TestAryoMotionOnnx
+10/10 Test: TestAryoMotionOnnx
+Command: "/home/kami/motion-guard/build/aryo-motion" "verify-onnx"
+Directory: /home/kami/motion-guard/build
+"TestAryoMotionOnnx" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-motion] ONNX port_gantry_ae.onnx | rmse_clean=0.00805118 rmse_fault=1.18002 -> PASS
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-motion] ONNX p25_cobot_kinematics_ae.onnx | rmse_clean=0.00528852 rmse_fault=1.18996 -> PASS
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-motion] ONNX p89_surgical_clamp_ae.onnx | rmse_clean=0.0117408 rmse_fault=1.18831 -> PASS
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"TestAryoMotionOnnx" end time: Dec 26 00:27 +0330
+"TestAryoMotionOnnx" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 26 00:27 +0330

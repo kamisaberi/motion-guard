@@ -537,8 +537,8 @@ CMakeFiles/test_motion_tier1_tier2_pipeline.dir/clean:
 # Target rules for target CMakeFiles/test_century_dispatch.dir
 
 # All Build rule for target.
-CMakeFiles/test_century_dispatch.dir/all: CMakeFiles/motion_guard.dir/all
 CMakeFiles/test_century_dispatch.dir/all: CMakeFiles/motion_guard_dissector_plugin.dir/all
+CMakeFiles/test_century_dispatch.dir/all: CMakeFiles/motion_guard.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/kami/motion-guard/build/CMakeFiles --progress-num=29,30 "Built target test_century_dispatch"

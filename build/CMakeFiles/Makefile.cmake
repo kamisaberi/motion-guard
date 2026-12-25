@@ -15,6 +15,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/local/lib/cmake/SentinelCenturyPillars/SentinelCenturyPillarsConfig.cmake"
   "/usr/local/lib/cmake/SentinelCenturyPillars/SentinelCenturyPillarsConfigVersion.cmake"
   "/usr/local/lib/cmake/SentinelCenturyPillars/SentinelCenturyPillarsTargets-noconfig.cmake"
+  "/usr/local/lib/cmake/SentinelCenturyPillars/SentinelCenturyPillarsTargets-release.cmake"
   "/usr/local/lib/cmake/SentinelCenturyPillars/SentinelCenturyPillarsTargets.cmake"
   "/usr/share/cmake-4.2/Modules/BasicConfigVersion-SameMajorVersion.cmake.in"
   "/usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake"

@@ -20,3 +20,7 @@ add_test([=[TestMotionTier1Tier2Pipeline]=] "/home/kami/motion-guard/build/test_
 set_tests_properties([=[TestMotionTier1Tier2Pipeline]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/motion-guard/CMakeLists.txt;183;add_test;/home/kami/motion-guard/CMakeLists.txt;0;")
 add_test([=[TestCenturyDispatchMotion]=] "/home/kami/motion-guard/build/test_century_dispatch")
 set_tests_properties([=[TestCenturyDispatchMotion]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/motion-guard/CMakeLists.txt;196;add_test;/home/kami/motion-guard/CMakeLists.txt;0;")
+add_test([=[TestAryoMotionCentury]=] "/home/kami/motion-guard/build/aryo-motion" "verify-century")
+set_tests_properties([=[TestAryoMotionCentury]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/motion-guard/CMakeLists.txt;244;add_test;/home/kami/motion-guard/CMakeLists.txt;0;")
+add_test([=[TestAryoMotionOnnx]=] "/home/kami/motion-guard/build/aryo-motion" "verify-onnx")
+set_tests_properties([=[TestAryoMotionOnnx]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/motion-guard/CMakeLists.txt;245;add_test;/home/kami/motion-guard/CMakeLists.txt;0;")
