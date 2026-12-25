@@ -1,19 +1,19 @@
-Start testing: Dec 24 14:33 +0330
+Start testing: Dec 25 19:54 +0330
 ----------------------------------------------------------
 8/8 Testing: TestCenturyDispatchMotion
 8/8 Test: TestCenturyDispatchMotion
 Command: "/home/kami/motion-guard/build/test_century_dispatch"
 Directory: /home/kami/motion-guard/build
-"TestCenturyDispatchMotion" start time: Dec 24 14:33 +0330
+"TestCenturyDispatchMotion" start time: Dec 25 19:54 +0330
 Output:
 ----------------------------------------------------------
-[motion-guard] Century P25 dispatch mean: 4.73552 ns/frame (sink=0)
+[motion-guard] Century P25 dispatch mean: 4.86402 ns/frame (sink=0)
 <end of output>
-Test time =   0.01 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchMotion" end time: Dec 24 14:33 +0330
+"TestCenturyDispatchMotion" end time: Dec 25 19:54 +0330
 "TestCenturyDispatchMotion" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 24 14:33 +0330
+End testing: Dec 25 19:54 +0330
