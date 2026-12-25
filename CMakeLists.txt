@@ -240,3 +240,6 @@ configure_file(
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/motion_guard.pc
     DESTINATION ${CMAKE_INSTALL_LIBDIR}/pkgconfig
 )
+
+add_test(NAME TestAryoMotionCentury COMMAND $<TARGET_FILE:aryo-motion> verify-century)
+add_test(NAME TestAryoMotionOnnx COMMAND $<TARGET_FILE:aryo-motion> verify-onnx)
