@@ -18,6 +18,9 @@
 BLACKBOX_LIB:FILEPATH=/usr/local/lib/libblackbox.so
 
 //Path to a program.
+CBMC_BIN:FILEPATH=/usr/bin/cbmc
+
+//Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=/usr/bin/addr2line
 
 //Path to a program.
@@ -285,6 +288,9 @@ SentinelCenturyPillars_DIR:PATH=/usr/local/lib/cmake/SentinelCenturyPillars
 //Path to a library.
 XINFER_LIB:FILEPATH=/usr/local/lib/libxinfer.so
 
+//Path to a program.
+Z3_BIN:FILEPATH=/usr/bin/z3
+
 //Value Computed by CMake
 motion_guard_BINARY_DIR:STATIC=/home/kami/motion-guard/build
 
@@ -519,6 +525,17 @@ _OPENSSL_openssl_INCLUDEDIR:INTERNAL=
 _OPENSSL_openssl_LIBDIR:INTERNAL=
 _OPENSSL_openssl_PREFIX:INTERNAL=
 _OPENSSL_openssl_VERSION:INTERNAL=
+//Compiler reason failure
+_Python3_Compiler_REASON_FAILURE:INTERNAL=
+//Development reason failure
+_Python3_Development_REASON_FAILURE:INTERNAL=
+//Path to a program.
+_Python3_EXECUTABLE:INTERNAL=/home/kami/sentinel-docs/.docs_venv/bin/python3
+//Python3 Properties
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;4;64;32;<none>;cpython-314-x86_64-linux-gnu;abi3;/usr/lib/python3.14;/home/kami/sentinel-docs/.docs_venv/lib/python3.14;/home/kami/sentinel-docs/.docs_venv/lib/python3.14/site-packages;/home/kami/sentinel-docs/.docs_venv/lib/python3.14/site-packages
+_Python3_INTERPRETER_SIGNATURE:INTERNAL=40e1d9ee9a50dcff12e0a7e0ca296119
+//NumPy reason failure
+_Python3_NumPy_REASON_FAILURE:INTERNAL=
 __pkg_config_arguments__OPENSSL:INTERNAL=QUIET;openssl
 __pkg_config_checked__OPENSSL:INTERNAL=1
 //ADVANCED property for variable: pkgcfg_lib__OPENSSL_crypto
