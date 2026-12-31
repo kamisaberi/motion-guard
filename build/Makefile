@@ -250,6 +250,19 @@ bench_latency/fast:
 .PHONY : bench_latency/fast
 
 #=============================================================================
+# Target rules for targets named bench_apples_to_apples
+
+# Build rule for target.
+bench_apples_to_apples: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bench_apples_to_apples
+.PHONY : bench_apples_to_apples
+
+# fast build rule for target.
+bench_apples_to_apples/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_apples_to_apples.dir/build.make CMakeFiles/bench_apples_to_apples.dir/build
+.PHONY : bench_apples_to_apples/fast
+
+#=============================================================================
 # Target rules for targets named test_ethercat_l2
 
 # Build rule for target.
@@ -352,6 +365,30 @@ test_century_dispatch: cmake_check_build_system
 test_century_dispatch/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/build
 .PHONY : test_century_dispatch/fast
+
+benchmarks/bench_apples_to_apples.o: benchmarks/bench_apples_to_apples.cpp.o
+.PHONY : benchmarks/bench_apples_to_apples.o
+
+# target to build an object file
+benchmarks/bench_apples_to_apples.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_apples_to_apples.dir/build.make CMakeFiles/bench_apples_to_apples.dir/benchmarks/bench_apples_to_apples.cpp.o
+.PHONY : benchmarks/bench_apples_to_apples.cpp.o
+
+benchmarks/bench_apples_to_apples.i: benchmarks/bench_apples_to_apples.cpp.i
+.PHONY : benchmarks/bench_apples_to_apples.i
+
+# target to preprocess a source file
+benchmarks/bench_apples_to_apples.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_apples_to_apples.dir/build.make CMakeFiles/bench_apples_to_apples.dir/benchmarks/bench_apples_to_apples.cpp.i
+.PHONY : benchmarks/bench_apples_to_apples.cpp.i
+
+benchmarks/bench_apples_to_apples.s: benchmarks/bench_apples_to_apples.cpp.s
+.PHONY : benchmarks/bench_apples_to_apples.s
+
+# target to generate assembly for a file
+benchmarks/bench_apples_to_apples.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_apples_to_apples.dir/build.make CMakeFiles/bench_apples_to_apples.dir/benchmarks/bench_apples_to_apples.cpp.s
+.PHONY : benchmarks/bench_apples_to_apples.cpp.s
 
 benchmarks/bench_latency.o: benchmarks/bench_latency.cpp.o
 .PHONY : benchmarks/bench_latency.o
@@ -871,6 +908,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... aryo-motion"
+	@echo "... bench_apples_to_apples"
 	@echo "... bench_latency"
 	@echo "... motion-guard-ctl"
 	@echo "... motion_guard"
@@ -884,6 +922,9 @@ help:
 	@echo "... test_motion_tier1_tier2_pipeline"
 	@echo "... test_plugin"
 	@echo "... test_surgical_tsn"
+	@echo "... benchmarks/bench_apples_to_apples.o"
+	@echo "... benchmarks/bench_apples_to_apples.i"
+	@echo "... benchmarks/bench_apples_to_apples.s"
 	@echo "... benchmarks/bench_latency.o"
 	@echo "... benchmarks/bench_latency.i"
 	@echo "... benchmarks/bench_latency.s"

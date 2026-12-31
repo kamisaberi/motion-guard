@@ -1,13 +1,13 @@
-TestEthercatL2 8 0.000500086
-TestCanfdBus 8 0.000498979
-TestMotionCbf 8 0.000436265
-TestSurgicalTsn 8 0.000384452
-TestSentinelPlugin 8 0.000569001
-TestMotionTier1Tier2Pipeline 8 0.00444542
-TestIso15066SsmA3 5 0.000647095
-TestCenturyDispatchMotion 9 0.00164934
-TestAryoMotionCentury 2 0.00199233
-TestAryoMotionOnnx 2 0.0203259
-TestCbmcMotionFormal 1 0.495363
-TestZ3MotionFormal 1 0.0656202
+TestEthercatL2 9 0.000392648
+TestCanfdBus 9 0.000398802
+TestMotionCbf 9 0.000354626
+TestSurgicalTsn 9 0.000372094
+TestSentinelPlugin 9 0.000392391
+TestMotionTier1Tier2Pipeline 9 0.00362856
+TestIso15066SsmA3 6 0.000566386
+TestCenturyDispatchMotion 10 0.00150026
+TestAryoMotionCentury 3 0.0013276
+TestAryoMotionOnnx 3 0.0138367
+TestCbmcMotionFormal 2 0.238296
+TestZ3MotionFormal 2 0.033238
 ---
